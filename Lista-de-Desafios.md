@@ -1,4 +1,4 @@
-# Lista de Desafios
+A listagem original se encontra nesse [link](https://github.com/MilenaCarecho/30diasDeCSS)
 
 * Dia 01 - Ícone de mídia social em camadas
 * Dia 02 - Loader animado
